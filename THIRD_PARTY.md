@@ -1,6 +1,6 @@
 # Third-party material
 
-Models and pictures for [Skyrenity](https://kiarashfa.github.io/Skyrenity/).
+Models, pictures and voices for [Skyrenity](https://kiarashfa.github.io/Skyrenity/).
 
 | Folder | Name | Terms |
 | --- | --- | --- |
@@ -8,6 +8,10 @@ Models and pictures for [Skyrenity](https://kiarashfa.github.io/Skyrenity/).
 | `aircraft/cessna-177b/people` | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft | MIT, text below; modified: seated, heads and clothes taken apart, reduced, resized; headsets and glasses built new |
 | `scenery/ground` | [Poly Haven](https://polyhaven.com): Withered Grass, Grass Ground, Forest Leaves 02, Dry Ground Rocks, Aerial Beach 01, Aerial Rocks 02, Aerial Asphalt 01, Gravel Concrete | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); recolored and joined into larger pieces |
 | `scenery/sky` | [Bright Star Catalogue, 5th Revised Ed.](http://tdc-www.harvard.edu/catalogs/bsc5.html) (Hoffleit and Warren, 1991) | Places, brightness and colors of the stars, packed |
+| `airports` | ["Passenger Boarding Bridge"](https://tevy.dev) by tevy.dev | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); taken apart into moving parts, pictures replaced by plain colors |
+| `gear` | ["Baggage Tractor and Carts", "Aircraft Pushback Tug", "Aircraft Fuel Truck", "Passenger Stairs Truck", "Road Worker"](https://tevy.dev) by tevy.dev | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); joined into one file, reduced, partly rebuilt; belt loaders, power units, light towers and cones built new |
+| `voices` | Voices of [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0); phrases of the radio, spoken by a computer with this model, cut and evened out |
+| `listening` | [tinyasr](https://github.com/dkaraush/tinyasr) by dkaraush, with [Silero VAD](https://github.com/snakers4/silero-vad), Copyright (c) 2020-present Silero Team (MIT, text below) | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0); unchanged, the large model in two pieces. Its models were trained mainly on [YODAS v3](https://huggingface.co/datasets/espnet/yodas3) (ESPnet, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) |
 
 The folders `aircraft/parked`, `scenery/trees` and `vehicles` are own work of the project. The [license of Skyrenity](https://github.com/kiarashfa/Skyrenity/blob/main/LICENSE) applies to them.
 
